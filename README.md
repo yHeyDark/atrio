@@ -4,7 +4,7 @@ App de palácio da memória: guarde o que importa em lugares que você já conhe
 
 **Código aberto (open source), sob a [licença MIT](LICENSE).** Você pode usar, estudar, modificar e redistribuir, inclusive em projetos comerciais. Basta manter o aviso da licença.
 
-**[Baixar o APK para Android](https://github.com/yHeyDark/atrio/raw/main/atrio-0.1.1.apk)** (versão 0.1.1, 31 MB) · **[Ver a página do projeto](https://yheydark.github.io/atrio/)**
+**[Baixar o APK para Android](https://github.com/yHeyDark/atrio/raw/main/atrio-0.1.1.apk)** (versão 0.1.1, 31 MB) · **[Ver a página do projeto](https://atrio-amber-two.vercel.app/)**
 
 <p>
   <img src="telas/palacios.png" width="220" alt="Lista de palácios">
